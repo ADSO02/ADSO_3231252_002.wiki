@@ -1,6 +1,6 @@
 Welcome to the ADSO_3231252_002 wiki!
 
-Team ADSO_3231252_002
+Team ADSO_3231252_002. Our reposity
 
 |        Name        |   Last Name   |    Rol    |  Phone Number  |          E-mail              |
 |--------------------|---------------|-----------|----------------|------------------------------|
