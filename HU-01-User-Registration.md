@@ -1,6 +1,6 @@
 Detailed user history:
 
-| IDENTIFIER | UNIQUE CODE UH-01 |
+| IDENTIFIER | HU-01 |
 |------------|-------------------|
 | Name | User resgistration     |
 | Descrptions |As a new user, I want to register on the system by entering my personal information, <br> so I can access the platform's features. |
