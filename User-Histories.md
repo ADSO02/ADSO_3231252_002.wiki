@@ -8,4 +8,16 @@ Detailed user history:
 | MOCKUPS |  |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
+Revision
+<br>
+
+|CRITERIA | COMMENT  | | MANE |
+|----------|----------|--------|
+| Complete | 
+| Consistent | 
+| Negotiable | 
+| Valuable | 
+| Estimable | 
+| Small | 
+| Verifiable | 
 
