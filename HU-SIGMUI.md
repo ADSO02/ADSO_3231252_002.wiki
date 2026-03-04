@@ -8,7 +8,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | HU-02 | [Secure Login](#hu-02--secure-login) | Citizen | High |
 | HU-03 | [Vehicle Management](#hu-03--vehicle-management) | Administrator | High |
 | HU-04 | [Available Zones Query](#hu-04--available-zones-query) | Citizen | High |
-| HU-05 | [Slor Reservation](#hu-05--slot-reservation) | Citizen | High |
+| HU-05 | [Slot Reservation](#hu-05--slot-reservation) | Citizen | High |
 | HU-06 | (Simulated-Payment) | Citizen | High |
 | HU-07 | (Reservation-Cancellation) | Citizen | Medium |
 | HU-08 | (Reservation-History) | Citizen | Medium |
@@ -72,36 +72,17 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Small | | |
 | Testable | | |
 
-# HU-04 - Available Zones Query
+---
+
+# HU-04 – Available Zones Query
 
 | IDENTIFIER | HU-04 |
 |------------|-------|
-| Name | Available-Zones-Query |
-| Description | As a system administrator, I want to register, edit, and delete vehicles to keep vehicle information up to date on the platform. |
-| Acceptance Criteria | 1. The system must allow the registration of a vehicle with its license plate, make, model, and year. <br> 2. The license plate must be unique. <br> 3. The system must allow the editing of existing vehicle information. <br> 4. The system must allow the deletion of a vehicle. <br> 5. The system must display a confirmation message when changes are saved. <br> 6. The system must validate that all required fields are completed. |
+| Name | Available Zones Query |
+| Description | As a citizen, I want to consult the available parking zones on the platform, <br> so I can choose the most convenient one for my needs. |
+| Acceptance Criteria | 1. The system must display a list of available parking zones. <br> 2. It must show the name, location and available spots for each zone. <br> 3. It must display zones on an interactive map. <br> 4. It must show a message when no zones are available. <br> 5. It must be accessible only to authenticated users. |
 | Mockups | — |
 | Author | @JosephGomez8 |
-
-
-| Criteria | COMMENT | MADE FOR |
-|------|-------|--------|
-|Complete|  |  |
-| Consistent |  |
-| Negotiable | |
-| Valuable |  |
-| Estimable | |
-| Small | |
-| Testable | |
-
-# HU-05 Slot Reservation
-
-| IDENTIFIER | HU-05 |
-|------------|-------|
-| Name | Slot Reservation |
-| Description | As a citizen, I want to reserve a parking spot in an available zone, <br> so I can guarantee my space before arriving. |
-| Acceptance Criteria | 1. The system must allow selecting a zone and reserving a spot. <br> 2. It must validate that spots are available before confirming the reservation. <br> 3. It must associate the reservation with the user's registered vehicle. <br> 4. It must display a confirmation message with the reservation details. <br> 5. It must update the zone's available spots after reserving. <br> 6. It must not allow double reservations for the same time slot. <br> 7. There should be no empty fields allowed. |
-| Mockups | — |
-| Author | @JosephGomez8 @t_vxrgas |
 
 | Criteria | Comment | Made for |
 |----------|---------|----------|
@@ -113,3 +94,24 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Small | | |
 | Testable | | |
 
+---
+
+# HU-05 – Slot Reservation
+
+| IDENTIFIER | HU-05 |
+|------------|-------|
+| Name | Slot Reservation |
+| Description | As a citizen, I want to reserve a parking spot in an available zone, <br> so I can guarantee my space before arriving. |
+| Acceptance Criteria | 1. The system must allow selecting a zone and reserving a spot. <br> 2. It must validate that spots are available before confirming the reservation. <br> 3. It must associate the reservation with the user's registered vehicle. <br> 4. It must display a confirmation message with the reservation details. <br> 5. It must update the zone's available spots after reserving. <br> 6. It must not allow double reservations for the same time slot. |
+| Mockups | — |
+| Author | @JosephGomez8 <br> @t_vxrgas |
+
+| Criteria | Comment | Made for |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
