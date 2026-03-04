@@ -37,7 +37,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Small | |
 | Testable | |
 
-*HU-03
+# HU-03
 
 | IDENTIFIER | HU-03 |
 |------------|-------|
