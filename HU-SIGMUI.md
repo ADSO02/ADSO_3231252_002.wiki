@@ -4,17 +4,17 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 
 | ID | Title | Actor | Priority |
 |----|-------|-------|----------|
-| HU-01 | [User Registration](#hu-01--user-registration) | Citizen | High |
-| HU-02 | [Secure Login](#hu-02--secure-login) | Citizen | High |
-| HU-03 | [Vehicle Management](#hu-03--vehicle-management) | Administrator | High |
-| HU-04 | [Available Zones Query](#hu-04--available-zones-query) | Citizen | High |
-| HU-05 | [Slot Reservation](#hu-05--slot-reservation) | Citizen | High |
-| HU-06 | (Simulated-Payment) | Citizen | High |
-| HU-07 | (Reservation-Cancellation) | Citizen | Medium |
-| HU-08 | (Reservation-History) | Citizen | Medium |
-| HU-09 | (Zone-Management) | Administrator | High |
-| HU-10 | (Administrative-Dashboard) | Administrator | Medium |
-| HU-11 | (User-Management) | Administrator | Medium |
+| [HU-01](#hu-01--user-registration) | User Registration | Citizen | High |
+| [HU-02](#hu-02--secure-login) | Secure Login | Citizen | High |
+| [HU-03](#hu-03--vehicle-management) | Administrator | High |
+| [HU-04](#hu-04--available-zones-query) | Available Zones Query | Citizen | High |
+| [HU-05](#hu-05--slot-reservation) | Slot Reservation | Citizen | High |
+| [HU-06](#hu-06--simulated-payment) | Simulated Payment | Citizen | High |
+| [HU-07](#hu-07--reservation-cancellation) | Reservation Cancellation | Citizen | Medium |
+| [HU-08](#hu-08--reservation-history) | Reservation History | Citizen | Medium |
+| [HU-09](#hu-09--zone-management) | Zone Management | Administrator | High |
+| [HU-10](#hu-10--administrative-dashboard) | Administrative Dashboard | Administrator | Medium |
+| [HU-11](#hu-11--user-management) | User Management | Administrator | Medium |
 
 ---
 
