@@ -28,6 +28,17 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 |
 
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
+
 ---
 
 # HU-02 – Secure Login
@@ -40,7 +51,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -62,7 +73,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -84,7 +95,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -106,7 +117,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -128,7 +139,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -150,7 +161,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -170,7 +181,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -192,7 +203,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -213,7 +224,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
@@ -234,7 +245,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
-| Criteria | Comment | Made for |
+| Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
 | Consistent | | |
