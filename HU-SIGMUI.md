@@ -10,7 +10,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | [HU-04](#hu-04--available-zones-query) | Available Zones Query | Citizen | High |
 | [HU-05](#hu-05--slot-reservation) | Slot Reservation | Citizen | High |
 | [HU-06](#hu-06--simulated-payment) | Simulated Payment | Citizen | High |
-| [HU-07](#hu-07--reservation-cancellation) | Reservation Cancellation | Citizen | Medium |
+| [HU-07](#hu-07--cancellation-of-reservation ) | Cancellation of reservation  | Citizen | Medium |
 | [HU-08](#hu-08--reservation-history) | Reservation History | Citizen | Medium |
 | [HU-09](#hu-09--zone-management) | Zone Management | Administrator | High |
 | [HU-10](#hu-10--administrative-dashboard) | Administrative Dashboard | Administrator | Medium |
