@@ -28,6 +28,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 |
 
+Review
+
 | Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
@@ -51,6 +53,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @t_vxrgas |
 
+Review
+
 | Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
@@ -72,6 +76,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Acceptance Criteria | 1. The system must allow the registration of a vehicle with its license plate, make, model, and year. <br> 2. The license plate must be unique. <br> 3. The system must allow the editing of existing vehicle information. <br> 4. The system must allow the deletion of a vehicle. <br> 5. The system must display a confirmation message when changes are saved. <br> 6. The system must validate that all required fields are completed. |
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
+
+Review
 
 | Criteria | Comment | Made by |
 |----------|---------|----------|
@@ -95,6 +101,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
+Review
+
 | Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
@@ -116,6 +124,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Acceptance Criteria | 1. The system must allow selecting a zone and reserving a spot. <br> 2. It must validate that spots are available before confirming the reservation. <br> 3. It must associate the reservation with the user's registered vehicle. <br> 4. It must display a confirmation message with the reservation details. <br> 5. It must update the zone's available spots after reserving. <br> 6. It must not allow double reservations for the same time slot. |
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
+
+Review
 
 | Criteria | Comment | Made by |
 |----------|---------|----------|
@@ -139,6 +149,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
+Review
+
 | Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
@@ -161,6 +173,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
+Review
+
 | Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
@@ -180,6 +194,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Acceptance Criteria | 1. The system must display a list of all the user's reservations. <br> 2. It must show the zone, date, duration and payment status for each reservation. <br> 3. It must allow filtering reservations by status (Pending, Paid, Cancelled). <br> 4. It must display a message when there are no reservations yet. <br> 5. It must be accessible only to authenticated users. <br> 6. It must not allow access to other users' reservation history. |
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
+
+Review
 
 | Criteria | Comment | Made by |
 |----------|---------|----------|
@@ -201,7 +217,9 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Description | As a system administrator, I want to manage the system zones to keep the information and availability of each zone up to date. |
 | Acceptance Criteria | 1. The system must allow the creation of a new zone with a name, location, and capacity. <br> 2. The system must allow the editing of information for an existing zone. <br> 3. The system must allow the deletion of a zone (if it has no active reservations). <br> 4. Each zone must have a unique identifier. <br>  5. The system must validate that the required fields are complete. <br> 6. The system must allow the maximum capacity of the zone to be defined. <br> 7. The system must display the status of the zone (active/inactive). <br> 8. The system must prevent the deletion of a zone if it has active reservations. <br> 9. The system must display a confirmation message when saving changes. <br> 10. Changes made must be reflected immediately in the system.
 | Mockups | — |
-| Author | @JosephGomez8 <br> @t_vxrgas |
+| Author | @JosephGomez8 |
+
+Review
 
 | Criteria | Comment | Made by |
 |----------|---------|----------|
@@ -224,6 +242,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
+Review
+
 | Criteria | Comment | Made by |
 |----------|---------|----------|
 | Complete | | |
@@ -244,6 +264,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Acceptance Criteria | 1. The system must allow the list of registered users to be viewed. <br> 2. The system must allow a new user to be created. <br> 3. The system must allow the information of an existing user to be edited. <br> 4. The system must allow a user to be deactivated or deleted. <br>  5. The system must validate that the email address is unique. <br> 6. The system must display the user's status (active/inactive). <br> 7. The system must request confirmation before deleting or deactivating a user. <br> 8. Changes made must be reflected immediately in the system. <br> 9. Only administrators can access this functionality.
 | Mockups | — |
 | Author | @JosephGomez8 <br> @t_vxrgas |
+
+Review
 
 | Criteria | Comment | Made by |
 |----------|---------|----------|
