@@ -1,4 +1,4 @@
-## 🏠 [Home](Home)
+# 🏠 [Home]
 
 ## 📐 Architecture
 - [System Architecture](Architecture)
