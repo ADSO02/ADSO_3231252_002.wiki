@@ -24,7 +24,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 |------------|-------|
 | Name | User Registration |
 | Description | As a new user, I want to register on the system by entering my personal information, <br> so I can access the platform's features. |
-| Acceptance Criteria | 1. The system must allow data entry in a form. <br> 2. It must not allow duplicate email addresses to be registered. <br> 3. It must validate that passwords match. <br> 4. It must display clear error messages. <br> 5. It must confirm successful registration. <br> 6. Comply with password requirements: <br> - Do not exceed 8 characters <br> - Use special characters <br> - Uppercase letters <br> - The password must be alphanumeric. <br> 7. There should be no empty spaces. |
+| Acceptance Criteria | 1. The system must allow data entry in a form. <br> 2. It must not allow duplicate email addresses to be registered. <br> 3. It must validate that passwords match. <br> 4. It must display clear error messages. <br> 5. It must confirm successful registration. <br> 6. Comply with password requirements: <br> - It must have 8 characters <br> - Do not exceed 12 characters <br> - Use special characters <br> - Uppercase letters <br> - The password must be alphanumeric. <br> 7. There should be no empty spaces. |
 | Mockups | — |
 | Author | @JosephGomez8 |
 
