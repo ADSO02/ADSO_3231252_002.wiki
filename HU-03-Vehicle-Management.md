@@ -1,10 +1,10 @@
 | IDENTIFIER | HU-03 |
 |------------|-------|
 | Name | Vehicle Management |
-| Description | As a new user, I want to register on the system by entering my personal information, <br> so I can access the platform's features. |
-| Acceptance Criteria | 1. The system must allow data entry in a form. <br> 2. It must not allow duplicate email addresses to be registered. <br> 3. It must validate that passwords match. <br> 4. It must display clear error messages. <br> 5. It must confirm successful registration. <br> 6. Comply with password requirements: <br> - Do not exceed 16 characters <br> - Use special characters <br> - Uppercase letters <br> - The password must be alphanumeric. <br> 7. There should be no empty spaces. |
+| Description | As a system administrator, I want to register, edit, and delete vehicles to keep vehicle information up to date on the platform. |
+| Acceptance Criteria | 1. The system must allow the registration of a vehicle with its license plate, make, model, and year. <br> 2. The license plate must be unique. <br> 3. The system must allow the editing of existing vehicle information. <br> 4. The system must allow the deletion of a vehicle. <br> 5. The system must display a confirmation message when changes are saved. <br> 6. The system must validate that all required fields are completed. |
 | Mockups | — |
-| Author | @JosephGomez8 <br> @t_vxrgas |
+| Author | @JosephGomez8 |
 
 
 | Criteria | COMMENT | MADE FOR |
