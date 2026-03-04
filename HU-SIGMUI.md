@@ -60,7 +60,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Description | As a system administrator, I want to register, edit, and delete vehicles, <br> so I can keep vehicle information up to date on the platform. |
 | Acceptance Criteria | 1. The system must allow the registration of a vehicle with its license plate, make, model, and year. <br> 2. The license plate must be unique. <br> 3. The system must allow the editing of existing vehicle information. <br> 4. The system must allow the deletion of a vehicle. <br> 5. The system must display a confirmation message when changes are saved. <br> 6. The system must validate that all required fields are completed. |
 | Mockups | — |
-| Author | @JosephGomez8 |
+| Author | @JosephGomez8 <br> @t_vxrgas |
 
 | Criteria | Comment | Made for |
 |----------|---------|----------|
@@ -82,7 +82,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Description | As a citizen, I want to consult the available parking zones on the platform, <br> so I can choose the most convenient one for my needs. |
 | Acceptance Criteria | 1. The system must allow users to register a vehicle with its license plate number, make, model, and year. <br> 2. The license plate number must be unique within the system. <br> 3. The system must allow users to edit the information of a registered vehicle. <br> 4. The system must allow users to delete a vehicle associated with their account. <br> 5. The system must validate that the required fields are complete. <br> 6. The system must display a confirmation message when an action is performed correctly. <br> 7. The system must display an updated list of available zones. <br> 8. Each zone must include name, location, and status (available/unavailable). <br> 9. The system must indicate the number of available spaces per zone. <br> 10. The information must be updated automatically or when the page is refreshed. <br> 11. If there are no areas available, the system must display a clear message to the user. <br> 12. The system must correctly handle connection errors by displaying an informational message. <br> 13. The interface must be clear and understandable to the user. |
 | Mockups | — |
-| Author | @JosephGomez8 |
+| Author | @JosephGomez8 <br> @t_vxrgas |
 
 | Criteria | Comment | Made for |
 |----------|---------|----------|
@@ -148,7 +148,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Description | As a user of the system, I want to cancel a reservation I made to free up space and avoid unnecessary charges.|
 | Acceptance Criteria | 1. The system must allow the user to view their active reservations. <br> 2. The user must be able to select a reservation and cancel it.  <br> 3. The system must request confirmation before performing the cancellation. <br> 4. The system must change the status of the reservation to “Canceled.” <br>  5. The system must automatically release the reserved space. <br> 6. The user must receive a notification or confirmation message. <br> 7. If the reservation has already expired or been used, cancellation should not be allowed. <br> 8. The system must apply the defined cancellation policies (if there are time limits). <br> 9. The cancellation must be reflected immediately in the system. 
 | Mockups | — |
-| Author | @JosephGomez8 |
+| Author | @JosephGomez8 <br> @t_vxrgas |
 
 | Criteria | Comment | Made for |
 |----------|---------|----------|
