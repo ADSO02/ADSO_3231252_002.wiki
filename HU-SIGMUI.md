@@ -4,9 +4,9 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 
 | ID | Title | Actor | Priority |
 |----|-------|-------|----------|
-| HU-01 | [User Registration](User-Stories-Detail#hu-01--user-registration) | Citizen | High |
-| HU-02 | [Secure Login](User-Stories-Detail#hu-02--secure-login) | Citizen | High |
-| HU-03 | [Vehicle Management](User-Stories-Detail#hu-03--vehicle-management) | Administrator | High |
+| HU-01 | [User Registration](#hu-01--user-registration) | Citizen | High |
+| HU-02 | [Secure Login](#hu-02--secure-login) | Citizen | High |
+| HU-03 | [Vehicle Management](#hu-03--vehicle-management) | Administrator | High |
 | HU-04 | (Available-Zones-Query) | Citizen | High |
 | HU-05 | (Slot-Reservation) | Citizen | High |
 | HU-06 | (Simulated-Payment) | Citizen | High |
