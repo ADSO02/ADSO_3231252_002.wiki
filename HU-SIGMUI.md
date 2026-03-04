@@ -76,7 +76,7 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 
 | IDENTIFIER | HU-04 |
 |------------|-------|
-| Name | (Available-Zones-Query) |
+| Name | Available-Zones-Query |
 | Description | As a system administrator, I want to register, edit, and delete vehicles to keep vehicle information up to date on the platform. |
 | Acceptance Criteria | 1. The system must allow the registration of a vehicle with its license plate, make, model, and year. <br> 2. The license plate must be unique. <br> 3. The system must allow the editing of existing vehicle information. <br> 4. The system must allow the deletion of a vehicle. <br> 5. The system must display a confirmation message when changes are saved. <br> 6. The system must validate that all required fields are completed. |
 | Mockups | — |
@@ -92,3 +92,24 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 | Estimable | |
 | Small | |
 | Testable | |
+
+# HU-05
+
+| IDENTIFIER | HU-05 |
+|------------|-------|
+| Name | Slot Reservation |
+| Description | As a citizen, I want to reserve a parking spot in an available zone, <br> so I can guarantee my space before arriving. |
+| Acceptance Criteria | 1. The system must allow selecting a zone and reserving a spot. <br> 2. It must validate that spots are available before confirming the reservation. <br> 3. It must associate the reservation with the user's registered vehicle. <br> 4. It must display a confirmation message with the reservation details. <br> 5. It must update the zone's available spots after reserving. <br> 6. It must not allow double reservations for the same time slot. <br> 7. There should be no empty fields allowed. |
+| Mockups | — |
+| Author | @JosephGomez8 |
+
+| Criteria | Comment | Made for |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
