@@ -98,7 +98,7 @@ Review
 | IDENTIFIER | HU-02.2 |
 |------------|-------|
 | Name | Reset Password |
-| Description As the user of the system who requested password recovery, I want to be able to create a new secure password to regain access to my account. |
+| Description | As the user of the system who requested password recovery, I want to be able to create a new secure password to regain access to my account. |
 | Acceptance Criteria | 1. The system must display a form to reset the password when accessing from the link sent to the email. <br> 2. The form must contain the following fields: <br> * New password <br> * Confirm Password <br> 3. The system must validate that both passwords match. <br> 4. The system must validate that the password complies with security policies: <br> - It must have 8 characters <br> - Do not exceed 12 characters <br> - Use special characters <br> - Uppercase letters <br> - The password must be alphanumeric. <br> 5. If the password is valid, the system must save the new password in the database. <br> 6. The system must display a confirmation message indicating that the password was successfully updated. <br> 7. The user must be able to log in with the new password. <br> 8. The recovery link must expire after a certain amount of time for security reasons. <br> 9. The system must display a “Return to login” link or button after the user resets their password, which will redirect them to the login screen. |
 | Mockups | — |
 | Author | @JosephGomez8 |
