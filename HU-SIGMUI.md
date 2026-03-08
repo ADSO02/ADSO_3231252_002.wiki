@@ -6,6 +6,8 @@ Complete backlog of user stories for the Smart Urban Mobility Management System.
 |----|-------|-------|----------|
 | [HU-01](#hu-01--user-registration) | User Registration | Citizen | High |
 | [HU-02](#hu-02--secure-login) | Secure Login | Citizen | High |
+| [HU-02.1](##hu-02.1--forgot-password) | Forgot Password | Citizen | High |
+| [HU-02.2](##hu-02.1--Reset-password) | Reset Password | Citizen | High |
 | [HU-03](#hu-03--vehicle-management) | Vehicle Management | Administrator | High |
 | [HU-04](#hu-04--available-zones-query) | Available Zones Query | Citizen | High |
 | [HU-05](#hu-05--slot-reservation) | Slot Reservation | Citizen | High |
@@ -66,6 +68,55 @@ Review
 | Testable | | |
 
 ---
+
+## HU-02.1 – Forgot Password
+
+| IDENTIFIER | HU-02.1 |
+|------------|-------|
+| Name | Forgot Password |
+| Description | As a registered user of the system, I want to be able to reset my password when I have forgotten it so that I can securely access my account again. |
+| Acceptance Criteria | 1. The system must display a “Forgot my password” link or button on the login screen. <br> 2. When clicked, the system must request the user's registered email address. <br> 3. The system must validate that the email address exists in the database. <br> 4. If the email address is valid, the system must send a password recovery link to the user's email address. <br> 5. The link must direct the user to a screen where they can create a new password. |
+| Mockups | — |
+| Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
+---
+
+## HU-02.2 – Reset Password 
+
+| IDENTIFIER | HU-02.2 |
+|------------|-------|
+| Name | Reset Password |
+| Description As the user of the system who requested password recovery, I want to be able to create a new secure password to regain access to my account. |
+| Acceptance Criteria | 1. The system must display a form to reset the password when accessing from the link sent to the email. <br> 2. The form must contain the following fields: <br> * New password <br> * Confirm Password <br> 3. The system must validate that both passwords match. <br> 4. The system must validate that the password complies with security policies: <br> - It must have 8 characters <br> - Do not exceed 12 characters <br> - Use special characters <br> - Uppercase letters <br> - The password must be alphanumeric. <br> 5. If the password is valid, the system must save the new password in the database. <br> 6. The system must display a confirmation message indicating that the password was successfully updated. <br> 7. The user must be able to log in with the new password. <br> 8. The recovery link must expire after a certain amount of time for security reasons. <br> 9. The system must display a “Return to login” link or button after the user resets their password, which will redirect them to the login screen. |
+| Mockups | — |
+| Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
+---
+
 
 # HU-03 – Vehicle Management
 
