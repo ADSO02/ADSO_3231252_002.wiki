@@ -1,6 +1,6 @@
 Team ADSO_3231252_002. Our members
 
-|        Name        |   Last Name   |        Rol         |  Phone Number  |          E-mail              |     GitHub User    |
+|        Name        |   Last Name   |        Role        |  Phone Number  |          E-mail              |     GitHub User    |
 |--------------------|---------------|--------------------|----------------|------------------------------|--------------------|
 | Thomas Jacobo      | Vargas Orozco | Master/Full Stack  | 3017419011     | thomasvargas636@gmail.com    | t_vxrgas           |
 | Joseph Camilo      | Gómez Morales | AQ / Architect     | 3212640976     | gomezjoseph.ca@gmail.com     | JosephGomez8       |
