@@ -125,7 +125,7 @@ Review
 | Name | Vehicle Management |
 | Description | As a system administrator, I want to register, edit, and delete vehicles, <br> so I can keep vehicle information up to date on the platform. |
 | Acceptance Criteria | 1. The system must allow the registration of a vehicle with its license plate, make, model, and year. <br> 2. The license plate must be unique. <br> 3. The system must allow the editing of existing vehicle information. <br> 4. The system must allow the deletion of a vehicle. <br> 5. The system must display a confirmation message when changes are saved. <br> 6. The system must validate that all required fields are completed. |
-| Mockups | <img width="807" height="505" alt="image" src="https://github.com/user-attachments/assets/972026f0-819e-43ec-acc1-859b341b5ca4" />|
+| Mockups | <img width="600" alt="Gestión de Vehículos" src="https://github.com/user-attachments/assets/b25a054d-185c-4b62-a669-7352f035023a" /> |
 | Author | @JosephGomez8 <br> @t_vxrgas |
 
 Review
