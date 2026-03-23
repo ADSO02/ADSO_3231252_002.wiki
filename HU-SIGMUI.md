@@ -147,10 +147,34 @@ Review
 | IDENTIFIER | HU-03.1 |
 |------------|-------|
 | Name | Add Vehicle |
-| Description | As a system administrator, I want to register, edit, and delete vehicles, <br> so I can keep vehicle information up to date on the platform. |
-| Acceptance Criteria | 1. The system must allow the registration of a vehicle with its license plate, make, model, and year. <br> 2. The license plate must be unique. <br> 3. The system must allow the editing of existing vehicle information. <br> 4. The system must allow the deletion of a vehicle. <br> 5. The system must display a confirmation message when changes are saved. <br> 6. The system must validate that all required fields are completed. |
-| Mockups | <img width="600" alt="Gestión de Vehículos" src="https://github.com/user-attachments/assets/b25a054d-185c-4b62-a669-7352f035023a" /> |
-| Author | @JosephGomez8 <br> @t_vxrgas |
+| Description | As a user of the parking system, I would like to register a vehicle on the platform so that I can manage its entry, exit, and monitoring within the parking lot. |
+| Acceptance Criteria | 1. The user must be able to enter the vehicle's information: <br> - License plate number. <br> - Vehicle type. <br> - Vehicle make. <br> - Vehicle model. <br> - Vehicle year. <br> 2. The system must validate: <br> - That the license plate is not empty. <br> - That the license plate is not already registered. <br> 3. Upon saving: <br> - The vehicle is successfully stored in the database. <br> - A confirmation message is displayed (e.g., “Vehicle successfully added”). <br> 4. In case of an error: <br> - A message indicating the problem is displayed |
+| Mockups |  |
+| Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
+---
+
+# HU-03.2 – Remove Vehicle
+
+| IDENTIFIER | HU-03.2 |
+|------------|-------|
+| Name | Remove Vehicle |
+| Description | As a user of the parking system, I want to remove a registered vehicle to keep the database up to date and remove vehicles that no longer use the service. |
+| Acceptance Criteria | 1. The user must be able to select the vehicle to be deleted using the license plate number. <br> 2. The system must display a confirmation message before deleting: <br> “Are you sure you want to delete this vehicle?” <br> 3. Upon confirmation: <br> - The vehicle is successfully deleted from the database <br> - A success message is displayed <br> “Vehicle successfully deleted” <br> 4.  The system must verify: <br> - That the vehicle exists <br> - That the vehicle exists <br> 5. In case of an error: <br> - A message indicating the problem is displayed |
+| Mockups |  |
+| Author | @JosephGomez8 |
 
 Review
 
