@@ -44,6 +44,8 @@ Review
 | Small | | |
 | Testable | | |
 
+---
+
 # HU-01 – User Registration
 
 | IDENTIFIER | HU-01 |
@@ -308,6 +310,8 @@ Review
 | Small | | |
 | Testable | | |
 
+---
+
 # HU-08 – Reservation History
 
 | IDENTIFIER | HU-08 |
@@ -378,6 +382,7 @@ Review
 | Testable | | |
 
 ---
+
 # HU-11 – User Management
 
 | IDENTIFIER | HU-11 |
