@@ -95,7 +95,7 @@ Review
 
 ---
 
-# HU-02.1 – Forgot Password
+## HU-02.1 – Forgot Password
 
 | IDENTIFIER | HU-02.1 |
 |------------|-------|
@@ -119,7 +119,7 @@ Review
 
 ---
 
-# HU-02.2 – Reset Password 
+## HU-02.2 – Reset Password 
 
 | IDENTIFIER | HU-02.2 |
 |------------|-------|
@@ -168,7 +168,7 @@ Review
 
 ---
 
-# HU-03.1 – Add vehicle
+## HU-03.1 – Add vehicle
 
 | IDENTIFIER | HU-03.1 |
 |------------|-------|
@@ -192,7 +192,7 @@ Review
 
 ---
 
-# HU-03.2 – Remove Vehicle
+## HU-03.2 – Remove Vehicle
 
 | IDENTIFIER | HU-03.2 |
 |------------|-------|
