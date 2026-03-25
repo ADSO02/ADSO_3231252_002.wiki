@@ -52,15 +52,7 @@
 ---
 
 ### 👤 8. User Stories
-
-#### 🌐 Web
-- [Web User Stories](User-Stories-Web)
-
-#### 📱 Mobile
-- [Mobile User Stories](User-Stories-Mobile)
-
 #### 👤 User
 - [User Stories - User](User-Stories-User)
-
 #### 🛠️ Administrator
 - [User Stories - Admin](User-Stories-Admin)
