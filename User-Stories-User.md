@@ -13,5 +13,3 @@
 | [HU-06](HU-06-Simulated-Payment) | Simulated Payment | As a user, I want to pay for my reservation so that I can complete the process. |
 | [HU-07](HU-07-Cancellation) | Reservation Cancellation | As a user, I want to cancel a reservation so that I can free the space. |
 | [HU-08](HU-08-Reservation-History) | Reservation History | As a user, I want to view my reservation history so that I can track my activity. |
-
----
