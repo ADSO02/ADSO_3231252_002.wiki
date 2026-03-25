@@ -5,54 +5,47 @@
 
 ---
 
-### 📄 1. Requirements
-- [System Overview](Requirements)
-- [Functional Requirements](Requirements)
-- [Non-Functional Requirements](Requirements)
+### 📄 Requirements
+- [System Requirements](Requirements)
 
 ---
 
-### 📊 2. UML & System Modeling
+### 📊 UML & Modeling
 - [Context Diagram](Context)
-- [System Architecture (3-Tier)](Architecture)
-- [Component Diagram](Components)
-- [Deployment Diagram](Deployment)
+- [Architecture](Architecture)
+- [Components](Components)
+- [Deployment](Deployment)
 - [Class Diagram](Classes)
-- [Entity-Relationship Model](Entity-Relationship)
+- [Entity-Relationship](Entity-Relationship)
 - [Sequence Diagrams](Sequence)
 
 ---
 
-### 🎨 3. User Interface (UI/UX)
-- [UI Design](UI-UX)
+### 🎨 UI/UX
+- [User Interface](UI-UX)
 
 ---
 
-### ⚙️ 4. Technical Architecture
-- [Backend Structure](Technical-Architecture)
-- [API (REST)](Technical-Architecture)
-- [Authentication (JWT)](Technical-Architecture)
+### ⚙️ Technical Architecture
+- [Backend & API](Technical-Architecture)
 
 ---
 
-### 🚀 5. Deployment
+### 🚀 Deployment
 - [Deployment Guide](Deployment)
 
 ---
 
-### 📈 6. Project Management
-- [Scrum Methodology](Project-Management)
-- [Git Flow](Project-Management)
+### 📈 Project Management
+- [Scrum & Git Flow](Project-Management)
 
 ---
 
-### 📦 7. Deliverables
-- [Project Deliverables](Deliverables)
+### 👤 User Stories
+- [Overview](User-Stories)
 
----
-
-### 👤 8. User Stories
-#### 👤 User
+#### 🔵 User
 - [User Stories - User](User-Stories-User)
-#### 🛠️ Administrator
-- [User Stories - Admin](User-Stories-Admin)
+
+#### ⚫ Administrator
+- [User Stories - Administrator](User-Stories-Admin)
