@@ -42,7 +42,6 @@
 ---
 
 ### 👤 User Stories
-- [Overview](User-Stories)
 
 #### 🔵 User
 - [User Stories - User](User-Stories-User)
