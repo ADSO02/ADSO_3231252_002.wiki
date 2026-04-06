@@ -8,6 +8,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 # HU-02 – Secure Login
 
@@ -18,6 +30,18 @@
 | Acceptance Criteria | 1. The user must be able to enter email and password. <br> 2. The system must validate the credentials. <br> 3. If the credentials are correct, the user is redirected to the home page. <br> 4. If incorrect, an error message is displayed. <br> 5. The login interface must be optimized for mobile devices. |
 | Mockups |  |
 | Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
 
 ---
 
@@ -31,6 +55,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 
 # HU-02.2 – Reset Password
@@ -42,6 +78,18 @@
 | Acceptance Criteria | 1. The user must access through the recovery link. <br> 2. The user must be able to enter a new password. <br> 3. The system must validate password requirements. <br> 4. A success message must be displayed. |
 | Mockups |  |
 | Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
 
 ---
 
@@ -55,6 +103,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 
 # HU-03.1 – Add Vehicle
@@ -66,6 +126,18 @@
 | Acceptance Criteria | 1. The user must be able to enter: <br> - License plate <br> - Vehicle type <br> - Model <br> 2. The system must validate that the plate is unique. <br> 3. The vehicle must be saved successfully. <br> 4. A confirmation message must be displayed. <br> 5. The form must be optimized for mobile use. |
 | Mockups |  |
 | Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
 
 ---
 
@@ -79,6 +151,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 
 # HU-04 – Available Zones Query
@@ -90,6 +174,18 @@
 | Acceptance Criteria | 1. The system must display a list of available zones. <br> 2. Each zone must include availability information. <br> 3. The information must be updated in real time. <br> 4. The interface must be clear on mobile screens. |
 | Mockups |  |
 | Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
 
 ---
 
@@ -103,6 +199,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 
 # HU-06 – Simulated Payment
@@ -114,6 +222,18 @@
 | Acceptance Criteria | 1. The system must display a payment summary. <br> 2. The user must be able to confirm or cancel. <br> 3. The system must register the payment as successful. <br> 4. The interface must be adapted for mobile devices. |
 | Mockups |  |
 | Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
 
 ---
 
@@ -127,6 +247,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 
 # HU-08 – Reservation History
@@ -138,6 +270,18 @@
 | Acceptance Criteria | 1. The system must display a list of past reservations. <br> 2. Each record must include date, zone, and status. <br> 3. The list must be scrollable on mobile devices. |
 | Mockups |  |
 | Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
 
 ---
 
@@ -151,6 +295,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 
 # HU-10 – Administrative Dashboard
@@ -163,6 +319,18 @@
 | Mockups |  |
 | Author | @JosephGomez8 |
 
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
+
 ---
 
 # HU-11 – User Management
@@ -174,3 +342,15 @@
 | Acceptance Criteria | 1. The administrator must view the list of users. <br> 2. The administrator must be able to block or delete users. <br> 3. Changes must be applied immediately. <br> 4. The interface must be usable on mobile devices. |
 | Mockups |  |
 | Author | @JosephGomez8 |
+
+Review
+
+| Criteria | Comment | Made by |
+|----------|---------|----------|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Small | | |
+| Testable | | |
