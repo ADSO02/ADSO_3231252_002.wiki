@@ -3,12 +3,12 @@
 | IDENTIFIER | HU-00 |
 |------------|-------|
 | Name | Home Page |
-| Description | As a user of the parking system, I want to access the system’s home page to view general information and navigate to the various features. |
-| Acceptance Criteria | 1. When logging into the system, the user should see the home page. 2. The page should display: <br> - System name. <br> - Navigation menu (Add vehicle, Remove vehicle, Check-in, etc.) <br> - General information or summary. <br> 3. The user must be able to easily navigate to: <br> - Add vehicle. <br> - Remove vehicle. <br> - Check-in/check-out. <br> - Space availability <br> 4. The interface must be clear, organized, and easy to use. <br> 5. The system must load the page without errors. |
+| Description | As a user, I want to access the home page without needing to log in, so that I can learn about the platform’s features and navigate to the main sections. |
+| Acceptance Criteria | 1. When a user accesses the system URL, they must see the home page without needing to log in. <br><br> 2. The page should display: <br> - System name (PARKALIA). <br> - Brief description of the platform. <br> - Main features (vehicle management, zone availability, reservations, payments). <br> - Navigation menu. <br><br> 3. The user must be able to easily navigate to: <br> - Login page. <br> - Registration page. <br> - Public information sections (if applicable). |
 | Mockups |  |
 | Author | @t_vxrgas |
 
-Review
+## Review
 
 | Criteria | Comment | Made by |
 |----------|---------|----------|
