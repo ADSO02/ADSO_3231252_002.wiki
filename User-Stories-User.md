@@ -10,6 +10,6 @@
 | [HU-03.2](HU-03.2-Remove-Vehicle) | Remove Vehicle | As a user, I want to remove a vehicle so that I can keep my data updated. |
 | [HU-04](HU-04-Available-Zones) | Available Zones Query | As a user, I want to view available parking zones so that I can choose the best option. |
 | [HU-05](HU-05-Slot-Reservation) | Slot Reservation | As a user, I want to reserve a parking slot so that I can guarantee availability. |
-| [HU-06](HU-06-Simulated-Payment) | Simulated Payment | As a user, I want to pay for my reservation so that I can complete the process. |
+| [HU-06](HU-06-Payment) | Payment | As a user, I want to pay for my reservation so that I can complete the process. |
 | [HU-07](HU-07-Cancellation) | Reservation Cancellation | As a user, I want to cancel a reservation so that I can free the space. |
 | [HU-08](HU-08-Reservation-History) | Reservation History | As a user, I want to view my reservation history so that I can track my activity. |
