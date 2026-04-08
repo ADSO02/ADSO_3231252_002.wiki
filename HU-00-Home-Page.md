@@ -1,6 +1,6 @@
-# HU-00 – Home Page
+# HU-12 – Home Page
 
-| IDENTIFIER | HU-00 |
+| IDENTIFIER | HU-12 |
 |------------|-------|
 | Name | Home Page |
 | Description | As a user, I want to access the home page without needing to log in, so that I can learn about the platform’s features and navigate to the main sections. |
