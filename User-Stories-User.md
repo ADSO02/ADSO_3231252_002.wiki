@@ -1,6 +1,5 @@
 | ID | Name | Description |
 |----|------|-----------|
-| [HU-00](HU-00-Home-Page) | Home Page | As a user, I want to access the home page so that I can navigate through the system and view general information. |
 | [HU-01](HU-01-User-Registration) | User Registration | As a user, I want to register in the system so that I can access the platform features. |
 | [HU-02](HU-02-Secure-Login) | Secure Login | As a user, I want to log in securely so that I can access my account. |
 | [HU-02.1](HU-02.1-Forgot-Password) | Forgot Password | As a user, I want to recover my password so that I can regain access to my account. |
@@ -13,3 +12,4 @@
 | [HU-06](HU-06-Payment) | Payment | As a user, I want to pay for my reservation so that I can complete the process. |
 | [HU-07](HU-07-Cancellation) | Reservation Cancellation | As a user, I want to cancel a reservation so that I can free the space. |
 | [HU-08](HU-08-Reservation-History) | Reservation History | As a user, I want to view my reservation history so that I can track my activity. |
+| [HU-12](HU-12-Home-Page) | Home Page | As a user, I want to access the home page so that I can navigate through the system and view general information. |
