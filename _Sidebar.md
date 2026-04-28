@@ -21,11 +21,6 @@
 
 ---
 
-### 🎨 UI/UX
-- [User Interface](UI-UX)
-
----
-
 ### ⚙️ Technical Architecture
 - [Backend & API](Technical-Architecture)
 
