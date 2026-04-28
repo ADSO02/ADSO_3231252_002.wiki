@@ -2,7 +2,7 @@
 
 **Smart Urban Mobility Management System**
 
-SIGMUI is a web-based system designed to manage regulated parking zones in urban areas, allowing users to reserve parking spaces, manage vehicles, and perform simulated payments.
+SIGMUI is a web-based system designed to manage regulated parking zones in urban areas, allowing users to reserve parking spaces, manage vehicles, and perform payments.
 
 ---
 
@@ -16,7 +16,7 @@ The system includes:
 - Vehicle management
 - Parking zone monitoring
 - Reservation system
-- Simulated payment processing
+- Payment processing
 - Administrative dashboard
 
 ---
@@ -35,7 +35,7 @@ The system allows:
 - Registration and management of vehicles
 - Visualization of available parking zones
 - Reservation and cancellation of parking slots
-- Simulated payment processing
+- Payment processing
 - Administrative control of zones and users
 - Integration with external services (maps and payment simulation)
 
