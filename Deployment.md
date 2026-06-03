@@ -1,3 +1,1 @@
-<img width="1681" height="476" alt="image" src="https://github.com/user-attachments/assets/37daad82-795c-463e-84fd-e0e869ebea6e" />
-
-# | autor | @samuelct0108-max
+<img width="1176" height="1600" alt="WhatsApp Image 2026-05-17 at 2 17 37 PM" src="https://github.com/user-attachments/assets/13181d5f-155c-4f72-a2db-5dfa6b567234" />
