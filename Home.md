@@ -45,9 +45,9 @@ The system allows:
 
 SIGMUI follows a **3-tier architecture**:
 
-- **Presentation Layer** → Web interface (React / Angular)
+- **Presentation Layer** → Web interface (React)
 - **Business Logic Layer** → REST API with controllers, services, and JWT middleware
-- **Data Layer** → Relational database (PostgreSQL / MySQL)
+- **Data Layer** → Relational database (MySQL)
 
 ➡️ See more: [Architecture](Architecture)
 
@@ -94,7 +94,7 @@ The system is designed for a client-server environment:
 
 - Frontend served via web server  
 - Backend API running on Node.js / Python  
-- Database server (PostgreSQL / MySQL)  
+- Database server (MySQL)  
 - Optional Docker containers  
 
 ➡️ See details: [Deployment](Deployment)
