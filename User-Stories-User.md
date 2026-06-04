@@ -12,4 +12,3 @@
 | [HU-06](HU-06-Payment) | Payment | As a user, I want to pay for my reservation so that I can complete the process. |
 | [HU-07](HU-07-Cancellation) | Reservation Cancellation | As a user, I want to cancel a reservation so that I can free the space. |
 | [HU-08](HU-08-Reservation-History) | Reservation History | As a user, I want to view my reservation history so that I can track my activity. |
-| [HU-12](HU-12-Home-Page) | Home Page | As a user, I want to access the home page so that I can navigate through the system and view general information. |
